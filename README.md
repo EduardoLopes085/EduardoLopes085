@@ -17,10 +17,12 @@
 <details>
   <summary>👨‍💻 Sobre mim:</summary>
 
-  - 📍 Tenho 23 anos, moro em Fortaleza-CE.
-  - 🙋‍♂️ Decidi entrar para a área de desenvolvimento em 2020, quando me matriculei em um curso de nível técnico no SENAI. O concluí no final de 2021.
-  - 👨‍🎓 Sou graduando em Desenvolvimento de Sistemas, curso esse que me formo esse ano!
-  - 🏃‍♂️ Além disso, concluí o Geração Tech em novembro de 2024 recebendo a medalha de bronze. Sou aluno da UECE pelo Capacita Brasil nas trilhas de Full Stack e Ciência de Dados
+ - 📍 Tenho 23 anos e moro em Fortaleza-CE.
+- 💻 Entrei para a área de desenvolvimento em 2020, iniciando minha formação técnica no SENAI, concluída em 2021.
+- 🎓 Graduado em Desenvolvimento de Sistemas em 2026.
+- 🥉 Participante do Geração Tech, concluído em 2024 com medalha de bronze.
+- 🚀 Formação Full Stack pelo Capacita Brasil (UECE), incluindo residência prática de 3 meses no desenvolvimento de um gerenciador de tarefas.
+- 🛠️ Participante do Bootcamp Atlântico Avanti, desenvolvendo um sistema de Achados e Perdidos.
 
   - ⚡ No meu tempo livre, gosto de ler mangás, assistir animes, ouvir música ou jogar!
 </details>
@@ -30,7 +32,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-lopes-b74827232/)
 
 <!-- GithubStats -->
-![EduardoLopes085 GitHub stats](https://github-readme-stats.vercel.app/api?username=EduardoLopes085&show_icons=true&theme=gotham&include_all_commits=true&count_private=true)
+![EduardoLopes085 GitHub stats](https://github-readme-stats.vercel.app/api?username=EduardoLopes085&show_icons=true&theme=tokyonight)
 
 
 <!-- Linguagens mais usadas -->
