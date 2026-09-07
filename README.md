@@ -32,7 +32,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-lopes-b74827232/)
 
 <!-- GithubStats -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EduardoLopes085&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=EduardoLopes085)
 
 
 <!-- Linguagens mais usadas -->
