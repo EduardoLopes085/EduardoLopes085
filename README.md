@@ -32,11 +32,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-lopes-b74827232/)
 
 <!-- GithubStats -->
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=EduardoLopes085)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=EduardoLopes085&show_icons=true&theme=tokyonight)
 
 
 <!-- Linguagens mais usadas -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoLopes085&layout=compact&theme=gotham)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=EduardoLopes085&layout=compact&theme=tokyonight)
 
 
 <!-- Portfolio -->
