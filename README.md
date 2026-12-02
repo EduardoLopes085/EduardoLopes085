@@ -17,7 +17,7 @@
 <details>
   <summary>👨‍💻 Sobre mim:</summary>
 
- - 📍 Tenho 23 anos e moro em Fortaleza-CE.
+ - 📍 Tenho 25 anos e moro em Fortaleza-CE.
 - 💻 Entrei para a área de desenvolvimento em 2020, iniciando minha formação técnica no SENAI, concluída em 2021.
 - 🎓 Graduado em Desenvolvimento de Sistemas em 2026.
 - 🥉 Participante do Geração Tech, concluído em 2024 com medalha de bronze.
